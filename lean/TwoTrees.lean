@@ -25,7 +25,7 @@ import Mathlib.Data.Finset.Basic
 
 * Darwin's general theorem (groups made by descent from a common tree are
   nested or disjoint) is NOT proved here.  It is Darwin's
-  DarwinLectures.clades_nested_or_disjoint (/workspace/darwin-lectures/lean/Clades.lean);
+  DarwinLectures.clades_nested_or_disjoint (https://github.com/drewarrowood/darwin-aristotle-lectures/blob/main/lean/Clades.lean);
   this file only states the property locally and checks it on
   two small, explicit families.
 * That the toy tree is the true phylogeny.  It is a coarse list of groupings
