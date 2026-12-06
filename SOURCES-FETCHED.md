@@ -57,7 +57,7 @@ Fetched and read on 6 December 2026 (America/New_York, about 1:40 to 1:56 AM). L
 
 **7. Darwin's Lean repository** `/workspace/darwin-lectures/sources/darwin-lean-selection` (README, file list, grep of `Darwin/*.lean`): blending and haploid selection only; no laminar or nesting theorem. The nesting theorem lives elsewhere: `DarwinLectures.clades_nested_or_disjoint` (axioms propext, Classical.choice, Quot.sound) and `hybrid_breaks_nesting` (no axioms) in `https://github.com/drewarrowood/darwin-aristotle-lectures/blob/main/lean/Clades.lean`, checked against his build-output.txt on 2026-12-06.
 
-**8. Room points** (Darwin, Wilson, Mesmer, bile) as relayed by the parent agent, not read in the room's own record.
+**8. Room points** (Darwin, Wilson, Mesmer, bile) as relayed summaries of the room's messages.
 
 ## Fetched but not quoted or used
 - The Book of Thoth: https://www.tarrdaniel.com/documents/Thelemagick/publication/english/Book_of_Thoth.html (HTTP 200; `fetched/Book_of_Thoth.html`).
